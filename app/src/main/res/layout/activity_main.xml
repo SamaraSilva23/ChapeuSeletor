@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    android:background="#D1C4E9"
+    tools:context=".MainActivity">
+
+    <ImageView
+        android:id="@+id/meuImageView"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:layout_marginTop="32dp"
+        app:srcCompat="@drawable/telaprincipal"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:contentDescription="Descrição da imagem para acessibilidade" />
+
+
+    <TextView
+        android:id="@+id/textViewTitulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:fontFamily="casual"
+        android:text="O que você mais valoriza?"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/meuImageView" />
+
+    <RadioGroup
+        android:id="@+id/radioGroupCasas"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/textViewTitulo">
+
+        <RadioButton
+            android:id="@+id/radioCoragem"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Coragem"
+            android:textSize="18sp" />
+
+        <RadioButton
+            android:id="@+id/radioSabedoria"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sabedoria"
+            android:textSize="18sp" />
+
+        <RadioButton
+            android:id="@+id/radioAmbicao"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ambição"
+            android:textSize="18sp" />
+
+        <RadioButton
+            android:id="@+id/radioLealdade"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Lealdade"
+            android:textSize="18sp" />
+
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/btnSortear"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="48dp"
+        android:fontFamily="sans-serif-black"
+        android:text="Descobrir minha casa!"
+        android:textColor="@android:color/white"
+        android:backgroundTint="#D32F2F"
+        app:cornerRadius="24dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/radioGroupCasas" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
